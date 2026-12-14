@@ -4,9 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            height: 100vh;
+        }
+        .heading{
+            text-align: center;
+        }
+
+        .select-container{
+            display: flex;
+            gap: 96px;
+        }
+
+        .select-modal {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .select-modal-display > * {
+            margin:0;
+            padding:4px;
+        }
+
+        img{
+            width: 96px;
+            height: 96px;
+        }
+    </style>
 </head>
 <body>
-
+    <div class="container">
+        <div class="heading">
+            <h1>Rock Paper Scissors!</h1>
+            <h2 class="round-header">Round 1</h2>
+        </div>
+        <div class ="select-container">
+            <div class="select-modal">
+                <div class="select-modal-display">
+                    <img id="player-c-img" src="white_square.jpg">
+                    <p id="player-c-text"></p>
+                </div>
+                <p class="select-modal-title">Player</p>
+            </div>
+            <div class="select-modal">
+                <div class="select-modal-display">
+                    <img id="computer-c-img" src="white_square.jpg">
+                <p id="computer-c-text"></p>
+                </div>
+                <p class="select-modal-title">Computer</p>
+            </div>
+        </div>
+        <div id="options">
+            <button id="Rock">Rock</button>
+            <button id="Paper">Paper</button>
+            <button id="Scissors">Scissor</button>
+        </div>
+        <div id="results"></div>
+    </div>
     <script src="rps.js"></script>
 </body>
 </html>
